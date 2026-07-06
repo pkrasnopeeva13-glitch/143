@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>143 Любимому</title>
+    <style>
+        /* Сброс отступов и настройка на весь экран */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', 'Arial', sans-serif;
+            /* Основной темно-красный фон */
+            background-color: #3b0a0a;
+            /* Если картинка не загрузится, будет виден цвет */
+            background-image: url('https://images.unsplash.com/photo-1549007953-2b2c0f2b8f6e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+            background-size: cover;
+            background-position: center;
+            background-blend-mode: overlay;
+            /* Наложение темного тона на картинку */
+            background-color: rgba(40, 5, 5, 0.8);
+            padding: 20px;
+        }
+
+        /* Полупрозрачный контейнер для читаемости текста */
+        .card {
+            max-width: 750px;
+            width: 100%;
+            background-color: rgba(20, 3, 3, 0.65);
+            backdrop-filter: blur(3px);
+            padding: 40px 30px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+            text-align: center;
+            border: 1px solid rgba(180, 70, 70, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        /* Заголовок "Любимому" — шрифт 30, подчеркивание */
+        h1 {
+            font-size: 30px;
+            font-weight: 700;
+            color: #f5d0d0;
+            text-shadow: 0 0 15px #a03333, 0 0 30px #4a0f0f;
+            letter-spacing: 2px;
+            text-decoration: underline;
+            text-underline-offset: 10px;
+            text-decoration-color: #c55a5a;
+            margin-bottom: 25px;
+            word-break: break-word;
+        }
+
+        /* Основной текст — шрифт 18 */
+        p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #f2dfdf;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+            font-weight: 400;
+            letter-spacing: 0.3px;
+            margin: 0;
+            white-space: pre-wrap;
+            word-break: break-word;
+        }
+
+        /* Лёгкая адаптация для маленьких экранов */
+        @media (max-width: 480px) {
+            .card {
+                padding: 25px 18px;
+            }
+            h1 {
+                font-size: 26px;
+            }
+            p {
+                font-size: 16px;
+            }
+        }
+
+        /* Небольшой декоративный элемент снизу (по желанию) */
+        .card::after {
+            content: "❤️";
+            display: block;
+            margin-top: 25px;
+            font-size: 22px;
+            color: #b34b4b;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Любимому</h1>
+        <p>
+            Спасибо за всё, я рада, что ты появился в моей жизни, правда. Я люблю тебя очень. Прости, что из-за моих проблем мы ругались много, что так и не получилось измениться сколько бы сил не вкладывала в это. Будь счастлив, солнышко. Сияй.
+        </p>
+    </div>
+</body>
+</html>
